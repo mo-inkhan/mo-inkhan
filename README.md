@@ -2,7 +2,7 @@
 
 #### I'm **Moin Khan**, a Data Scientist from Srinagar, Kashmir.
 
-I work as a **Senior Data Scientist** at **[Centiment](https://www.centiment.co)**
+I work as a **Principal Data Scientist** at **[Centiment](https://www.centiment.co)**
 
 Connect
 -------
