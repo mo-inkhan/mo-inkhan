@@ -3,12 +3,6 @@
 #### I'm **Moin Khan**, a Data Scientist from Srinagar, Kashmir.
 
 
-Connect
--------
-
-[![Moin's LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mo-inkhan/)
-[![Moin's Twitter](https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white)](https://www.twitter.com/mo_inkhan)
-
 GitHub Stats
 ------------
 [![Moin's GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=mo-inkhan&theme=radical)](https://moinkhan.dev)
