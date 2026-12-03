@@ -1,22 +1,22 @@
 # Moin Khan
 
-**Principal Data Scientist at Centiment · CTO at Eonyx Infotech**
+**Principal Data Scientist at Centiment**
 
-Materials engineer by training (NIT Srinagar, Gold Medalist · IISc research). I build ML and LLM systems that hold up in production, and I care most about the parts that usually break: evaluation, data quality, cost, and failure modes.
+Materials engineer by training. I build ML and LLM systems that hold up in production, and I care most about the parts that usually break: evaluation, data quality, cost, and failure modes.
 
 <p>
-  <img src="https://img.shields.io/badge/Applied_ML-0d1712?style=for-the-badge&labelColor=0d1712&color=238636" alt="Applied ML" />
+  <img src="https://img.shields.io/badge/Applied_ML-0d1712?style=for-the-badge&color=238636" alt="Applied ML" />
   <img src="https://img.shields.io/badge/LLM_Systems-0d1712?style=for-the-badge&color=238636" alt="LLM Systems" />
   <img src="https://img.shields.io/badge/Evaluation-0d1712?style=for-the-badge&color=238636" alt="Evaluation" />
   <img src="https://img.shields.io/badge/Scientific_ML-0d1712?style=for-the-badge&color=238636" alt="Scientific ML" />
   <img src="https://img.shields.io/badge/Data_Quality-0d1712?style=for-the-badge&color=238636" alt="Data Quality" />
 </p>
 
-[Production work](#production-work) · [How I work](#how-i-work) · [Toolkit](#toolkit) · [Research roots](#research-roots) · [Now](#currently-thinking-about)
+[Production work](#production-work) · [Tools](#tools-i-build) · [Toolkit](#toolkit) · [Education](#education) · [Now](#currently-thinking-about)
 
 ![Green terminal prompt connected to a branching code graph](assets/code-banner.svg)
 
-![Highlights: Principal Data Scientist, CTO, Gold Medalist, IISc research](assets/highlights.svg)
+![Focus areas: LLM systems, evaluation, data quality, scientific ML](assets/highlights.svg)
 
 ---
 
@@ -48,9 +48,9 @@ flowchart LR
 
 **Trade-offs I owned.** Model choice per step by cost and latency, not by default. Structured outputs and validation over prompt cleverness. Grounding and citation over "nicer" prose.
 
-### 2. Automated response-quality validation · Centiment
+### 2. Automated response-quality validation
 
-**Problem.** Paid panels attract speeders, straight-liners, bots and, increasingly, LLM-written answers. Bad responses silently corrupt every downstream analysis.
+Paid panels attract speeders, straight-liners, bots and, increasingly, LLM-written answers. Bad responses silently corrupt every downstream analysis.
 
 ```mermaid
 flowchart LR
@@ -65,39 +65,20 @@ flowchart LR
     HR -. labels .-> S2
 ```
 
-**What I built**
-- A layered scoring system combining behavioural signals with text-level models.
-- Decisions expressed as calibrated risk scores with reasons, not a black-box reject, so operations teams can tune thresholds per project and audit each call.
-
-**Why it is hard.** Labels are scarce and adversarial behaviour drifts. False positives cost real respondents money and trust, so precision on the reject path matters more than headline accuracy.
+A layered scoring system combines behavioural signals with text-level models and returns a calibrated risk score with reasons, not a black-box reject, so operations teams can tune thresholds per project and audit each call. Labels are scarce and adversarial behaviour drifts. False positives cost real respondents money and trust, so precision on the reject path matters more than headline accuracy.
 
 ### 3. Analytics, predictive modelling and platform · Centiment
 
 - Predictive models for operational questions such as completion, quality, and fielding outcomes, built to be explainable to non-technical stakeholders.
 - Application and database architecture for analytics workloads, plus deployment automation so models and AI features ship through the same pipeline as product code.
 
-### 4. Technical leadership · Eonyx Infotech (CTO, Designated Partner)
-
-Own architecture, hiring bar, and delivery for client products that combine software engineering with applied AI/ML: scoping what should be ML and what should be a rule, choosing build vs buy, and getting systems from prototype to monitored production.
-
 ---
 
-## How I work
+## Tools I build
 
-| Principle | In practice |
-|---|---|
-| **Evaluation before iteration** | No prompt or model change ships without an offline eval set and a regression check. |
-| **Simple baseline first** | Heuristics and linear models set the bar. Complexity has to beat it measurably. |
-| **Data quality is the model** | I spend more time on labelling, validation and leakage checks than on architecture search. |
-| **Design for failure** | Structured outputs, schema validation, fallbacks, timeouts and cost ceilings on every LLM call. |
-| **Explainability for the user, not the paper** | Every automated decision carries a reason a stakeholder can act on. |
-| **Physics-informed instincts** | Materials science taught me to distrust models that fit data but violate known constraints. |
+**[rubber-duck](https://github.com/mo-inkhan/rubber-duck)** · A Claude Code plugin that debugs with you through questions instead of answers. It narrows the problem one step at a time and reveals the solution only when you ask.
 
-### Better questions over faster answers
-
-I believe the best AI assistant improves the human's reasoning, not just their throughput. So I built [**rubber-duck**](https://github.com/mo-inkhan/rubber-duck), a Claude Code plugin that debugs with you one question at a time and only reveals the answer when you ask.
-
-[![Illustrative rubber-duck session showing a follow-up question about an API timeout](assets/rubber-duck-preview.svg)](https://github.com/mo-inkhan/rubber-duck)
+[![rubber-duck session narrowing an API timeout to a root cause through three questions](assets/rubber-duck-preview.svg)](https://github.com/mo-inkhan/rubber-duck)
 
 ---
 
@@ -115,21 +96,11 @@ I believe the best AI assistant improves the human's reasoning, not just their t
 
 ---
 
-## Research roots
+## Education
 
 ![Abstract lattice with two domains meeting along an irregular boundary](assets/materials-lattice.svg)
 
-**B.Tech, Metallurgical and Materials Engineering, NIT Srinagar** · Gold Medalist, First Rank (9.212/10)
-
-```mermaid
-timeline
-    title From materials to machine learning
-    IISc Bengaluru : Monte Carlo + Ising model for spinodal decomposition
-    NIT Srinagar : ANN property prediction for ECAP iron and Ni superalloys : ML linking NDT to destructive tests : CNN image restoration
-    Industry : Principal Data Scientist, Centiment : CTO, Eonyx Infotech
-```
-
-The common thread from then to now: small, noisy, expensive data, and models that must respect the physics or the business they sit inside.
+**B.Tech, Metallurgical and Materials Engineering · NIT Srinagar**
 
 ---
 
