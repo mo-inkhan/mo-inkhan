@@ -2,24 +2,24 @@
   <title id="t">An evaluation run for a new summarizer prompt: faithfulness, coverage and cost are scored against the production baseline, and the release gate blocks it because faithfulness regressed.</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0f1f16"/>
-      <stop offset="1" stop-color="#070d0a"/>
+      <stop offset="0" stop-color="#22130d"/>
+      <stop offset="1" stop-color="#0f0805"/>
     </linearGradient>
   </defs>
   <style>
     .m{font:13px Consolas,monospace}
-    .u{fill:#a1efb6}.a{fill:#e4f1e7}.dim{fill:#6f8f7a}.bad{fill:#f0883e}
-    .k{font:600 11px Consolas,monospace;fill:#6bd98c;letter-spacing:2px}
-    .t{font:700 15px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#eaf5ee}
-    .s{font:12px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#8fb39b}
+    .u{fill:#ffc2ad}.a{fill:#fbeae4}.dim{fill:#9c7466}.bad{fill:#ff5c5c}
+    .k{font:600 11px Consolas,monospace;fill:#ff9b7a;letter-spacing:2px}
+    .t{font:700 15px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#fdf0eb}
+    .s{font:12px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#c99a89}
     .l{opacity:0;animation:in .4s ease forwards}
     @keyframes in{to{opacity:1}}
-    .n{fill:#0d1712;stroke:#3fb950;stroke-width:1.5}
-    .e{stroke:#2a4d37;stroke-width:1.5}
+    .n{fill:#1a0f0b;stroke:#ff7f50;stroke-width:1.5}
+    .e{stroke:#4f2a1e;stroke-width:1.5}
   </style>
-  <rect x="1" y="1" width="858" height="298" rx="14" fill="url(#bg)" stroke="#2a4d37" stroke-width="1.5"/>
-  <path d="M1 44H859M520 44V299" stroke="#2a4d37"/>
-  <g fill="#3fb950"><circle cx="24" cy="22" r="5"/><circle cx="42" cy="22" r="5" opacity=".55"/><circle cx="60" cy="22" r="5" opacity=".25"/></g>
+  <rect x="1" y="1" width="858" height="298" rx="14" fill="url(#bg)" stroke="#4f2a1e" stroke-width="1.5"/>
+  <path d="M1 44H859M520 44V299" stroke="#4f2a1e"/>
+  <g fill="#ff7f50"><circle cx="24" cy="22" r="5"/><circle cx="42" cy="22" r="5" opacity=".55"/><circle cx="60" cy="22" r="5" opacity=".25"/></g>
   <text class="m dim" x="82" y="27">~/evals  ·  summarizer</text>
   <text class="k" x="540" y="27">RELEASE GATE</text>
 
@@ -38,6 +38,6 @@
     <g class="l" style="animation-delay:.8s"><circle class="n" cx="600" cy="90" r="9"/><text class="t" x="622" y="88">Replay</text><text class="s" x="622" y="104">golden set, fixed seeds</text></g>
     <g class="l" style="animation-delay:2.0s"><circle class="n" cx="600" cy="150" r="9"/><text class="t" x="622" y="148">Score</text><text class="s" x="622" y="164">quality · cost · latency</text></g>
     <g class="l" style="animation-delay:3.2s"><circle class="n" cx="600" cy="210" r="9"/><text class="t" x="622" y="208">Diff</text><text class="s" x="622" y="224">cluster the regressions</text></g>
-    <g class="l" style="animation-delay:3.8s"><circle cx="600" cy="262" r="9" fill="#f0883e"/><text class="t" x="622" y="267">Ship or block</text></g>
+    <g class="l" style="animation-delay:3.8s"><circle cx="600" cy="262" r="9" fill="#ff5c5c"/><text class="t" x="622" y="267">Ship or block</text></g>
   </g>
 </svg>

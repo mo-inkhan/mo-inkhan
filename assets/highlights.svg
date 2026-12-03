@@ -2,17 +2,17 @@
   <title id="t">Focus areas: LLM systems in production, evaluation, data quality, and scientific machine learning.</title>
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0f1f16"/>
-      <stop offset="1" stop-color="#08100c"/>
+      <stop offset="0" stop-color="#22130d"/>
+      <stop offset="1" stop-color="#120a07"/>
     </linearGradient>
   </defs>
   <style>
-    .c{fill:url(#g);stroke:#2a4d37;stroke-width:1.5}
-    .k{font:600 11px Consolas,monospace;fill:#6bd98c;letter-spacing:2px}
-    .h{font:700 20px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#eaf5ee}
-    .s{font:13px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#8fb39b}
-    .i{fill:none;stroke:#3fb950;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-    .d{fill:#3fb950}
+    .c{fill:url(#g);stroke:#4f2a1e;stroke-width:1.5}
+    .k{font:600 11px Consolas,monospace;fill:#ff9b7a;letter-spacing:2px}
+    .h{font:700 20px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#fdf0eb}
+    .s{font:13px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#c99a89}
+    .i{fill:none;stroke:#ff7f50;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .d{fill:#ff7f50}
   </style>
   <g>
     <rect class="c" x="1" y="1" width="205" height="148" rx="14"/>
