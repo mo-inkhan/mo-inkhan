@@ -23,7 +23,7 @@ Most of my work runs inside commercial products, so the code is private. These a
 LLMs are fluent but unreliable as components: malformed JSON, missing fields, plausible values that break downstream logic. I treat every model call as an untrusted API: schema-constrained generation, validation and repair loops, typed contracts between steps, and deterministic fallbacks when the model cannot comply.
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ff7f50','primaryTextColor':'#1a0f0b','primaryBorderColor':'#e0603a','lineColor':'#ff7f50','secondaryColor':'#ff9b7a','tertiaryColor':'#1a0f0b','edgeLabelBackground':'#ffc2ad','fontFamily':'Segoe UI, Helvetica, Arial'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#22130d','primaryTextColor':'#fdf0eb','primaryBorderColor':'#ff7f50','lineColor':'#ff7f50','secondaryColor':'#2e1810','tertiaryColor':'#1a0f0b','edgeLabelBackground':'#1a0f0b','fontFamily':'Segoe UI, Helvetica, Arial'}}}%%
 flowchart LR
     A[Request] --> B[Schema-constrained<br/>generation]
     B --> C{Validate<br/>schema, rules, policy}
@@ -43,7 +43,7 @@ Generating text is easy. Generating text that is true to its sources is not. Ret
 Bots, low-effort input and LLM-written text now contaminate the data that models learn from and decisions rely on. A layered system combines behavioural signals with text models and returns a calibrated risk score with reasons, so every decision is tunable and auditable. Labels are scarce and adversaries adapt, and false positives hurt real users, so precision on the reject path matters more than headline accuracy.
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ff7f50','primaryTextColor':'#1a0f0b','primaryBorderColor':'#e0603a','lineColor':'#ff7f50','secondaryColor':'#ff9b7a','tertiaryColor':'#1a0f0b','edgeLabelBackground':'#ffc2ad','fontFamily':'Segoe UI, Helvetica, Arial'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#22130d','primaryTextColor':'#fdf0eb','primaryBorderColor':'#ff7f50','lineColor':'#ff7f50','secondaryColor':'#2e1810','tertiaryColor':'#1a0f0b','edgeLabelBackground':'#1a0f0b','fontFamily':'Segoe UI, Helvetica, Arial'}}}%%
 flowchart LR
     R[Input] --> S1[Behavioural signals<br/>timing, patterns, consistency]
     R --> S2[Text models<br/>gibberish, duplication,<br/>off-topic, machine-written]
