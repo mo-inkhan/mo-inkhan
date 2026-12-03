@@ -29,7 +29,7 @@
     <text class="l a" x="24" y="140" style="animation-delay:1.4s">  coverage       0.91 → 0.94   ▲ +0.03</text>
     <text class="l a" x="24" y="166" style="animation-delay:2.0s">  cost / 1k      $0.42 → $0.31 ▲ -26%</text>
     <text class="l bad" x="24" y="192" style="animation-delay:2.6s">  faithfulness   0.97 → 0.93   ▼ -0.04</text>
-    <text class="l dim" x="24" y="226" style="animation-delay:3.2s">  38 regressions · top cause: merged themes</text>
+    <text class="l dim" x="24" y="226" style="animation-delay:3.2s">  38 regressions · top cause: unsupported claims</text>
     <text class="l bad" x="24" y="262" style="animation-delay:3.8s">✗ blocked: faithfulness below 0.95 floor</text>
   </g>
 

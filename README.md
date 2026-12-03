@@ -24,38 +24,36 @@ Materials engineer by training. I build ML and LLM systems that hold up in produ
 
 Most of my work runs inside commercial products, so the code is private. These are the problems and how I approach them.
 
-### 1. Turning research intent into rigorous surveys
+### 1. Reliable structured output
 
-Generic LLM output is fluent but methodologically weak: leading questions, double-barrelled items, broken skip logic. I build generation pipelines that turn a research brief into a structured, schema-validated survey, with checks for bias, logic and scale design before anything reaches a respondent.
+LLMs are fluent but unreliable as components: malformed JSON, missing fields, plausible values that break downstream logic. I treat every model call as an untrusted API: schema-constrained generation, validation and repair loops, typed contracts between steps, and deterministic fallbacks when the model cannot comply.
 
 ```mermaid
 flowchart LR
-    A[Research brief] --> B[Schema-constrained<br/>generation]
-    B --> C{Validation<br/>bias, logic, scales}
-    C -- fail --> B
-    C -- pass --> D[Survey in field]
-    D --> E[Open-ended responses]
-    E --> F[Theme clustering]
-    F --> G[Grounded summary<br/>with cited responses]
+    A[Request] --> B[Schema-constrained<br/>generation]
+    B --> C{Validate<br/>schema, rules, policy}
+    C -- fail --> R[Repair / retry<br/>with error context]
+    R --> C
+    C -- still failing --> F[Deterministic fallback]
+    C -- pass --> D[Downstream system]
     H[(Eval set +<br/>LLM-as-judge)] -. regression gate .-> B
-    H -. regression gate .-> G
 ```
 
-### 2. Summaries people can trust
+### 2. Grounding and hallucination
 
-Summarizing thousands of open-ended answers is easy. Summarizing them faithfully is not. Themes come first and prose second, so every claim in a summary traces back to the responses that support it, and vivid outliers never outweigh the majority.
+Generating text is easy. Generating text that is true to its sources is not. Retrieval, extraction and summarization are designed so every claim traces back to evidence, unsupported statements are flagged before they ship, and minority signals are not drowned out by whatever is most vivid.
 
-### 3. Keeping bad data out
+### 3. Trustworthy inputs in an age of generated content
 
-Paid panels attract speeders, straight-liners, bots and, increasingly, LLM-written answers. Bad responses silently corrupt every downstream analysis. A layered system combines behavioural signals with text models and returns a calibrated risk score with reasons, so every decision is tunable and auditable. Labels are scarce and fraud adapts, and false positives cost real people money, so precision on the reject path matters more than headline accuracy.
+Bots, low-effort input and LLM-written text now contaminate the data that models learn from and decisions rely on. A layered system combines behavioural signals with text models and returns a calibrated risk score with reasons, so every decision is tunable and auditable. Labels are scarce and adversaries adapt, and false positives hurt real users, so precision on the reject path matters more than headline accuracy.
 
 ```mermaid
 flowchart LR
-    R[Response] --> S1[Behavioural signals<br/>timing, patterns, consistency]
-    R --> S2[Text models<br/>gibberish, copy-paste,<br/>off-topic, machine-written]
+    R[Input] --> S1[Behavioural signals<br/>timing, patterns, consistency]
+    R --> S2[Text models<br/>gibberish, duplication,<br/>off-topic, machine-written]
     S1 --> M[Calibrated risk score<br/>+ reasons]
     S2 --> M
-    M --> T{Per-project<br/>threshold}
+    M --> T{Configurable<br/>threshold}
     T -- low risk --> OK[Accept]
     T -- uncertain --> HR[Human review]
     T -- high risk --> RJ[Reject with audit trail]
@@ -72,13 +70,13 @@ An LLM feature without evals is a demo. Every prompt, model or retrieval change 
 
 Token spend grows faster than usage if nobody is watching. I route each step to the smallest model that passes its eval, cache and batch where outputs are deterministic enough, and track cost per feature so trade-offs are explicit decisions rather than surprises on an invoice.
 
-### 6. Coding open text at scale
+### 6. Classification and extraction at scale
 
-Researchers need open-ended answers mapped to consistent codes across waves and studies. Embeddings and LLM classification propose a codebook, humans refine it, and the model applies it with confidence scores so low-certainty cases go to review instead of silently into a chart.
+Unstructured text only becomes useful once it is consistently labelled. Embeddings and LLMs propose a taxonomy, humans refine it, and the model applies it with confidence scores, so low-certainty cases go to review instead of silently into a dashboard.
 
-### 7. Forecasting before fielding
+### 7. Knowing when the model is wrong
 
-How long will a study take to fill, what will it cost, and will a niche audience be reachable at all? Predictive models on historical fielding data estimate incidence, completion and time to field, so projects are priced and planned on evidence instead of gut feel, and explained in terms account teams can act on.
+Models degrade quietly: inputs drift, providers update weights, prompts accumulate patches. Calibrated confidence, drift monitoring and sampled human review turn silent failures into alerts, with explanations stakeholders can act on.
 
 ---
 

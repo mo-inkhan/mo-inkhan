@@ -40,6 +40,6 @@
     <g transform="translate(20 18)"><path class="i" d="M0 16C6 0 12 0 18 16S30 32 36 16S46 4 50 10"/></g>
     <text class="k" x="20" y="74">04 · GROUND</text>
     <text class="h" x="20" y="102">Scientific ML</text>
-    <text class="s" x="20" y="126">models that respect physics</text>
+    <text class="s" x="20" y="126">models grounded in domain</text>
   </g>
 </svg>
