@@ -95,4 +95,10 @@ Models degrade quietly: inputs drift, providers update weights, prompts accumula
 
 Open to conversations on applied ML, LLM systems in production, and scientific machine learning.
 
+<p align="center">
+  <a href="https://github.com/mo-inkhan">
+    <img src="https://streak-stats.demolab.com/?user=mo-inkhan&amp;background=1a0f0b&amp;border=4f2a1e&amp;stroke=4f2a1e&amp;ring=ff7f50&amp;fire=ff9b7a&amp;currStreakNum=fdf0eb&amp;sideNums=fdf0eb&amp;currStreakLabel=ff7f50&amp;sideLabels=ff9b7a&amp;dates=c99a89&amp;border_radius=14" alt="GitHub contribution streak and total contributions" />
+  </a>
+</p>
+
 [Browse repositories](https://github.com/mo-inkhan?tab=repositories)
