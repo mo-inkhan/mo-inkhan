@@ -1,81 +1,144 @@
-### Hey! 👋
+# Moin Khan
 
-#### I'm **Moin Khan**, a Data Scientist from Srinagar, Kashmir.
+**Principal Data Scientist at Centiment · CTO at Eonyx Infotech**
 
+Materials engineer by training (NIT Srinagar, Gold Medalist · IISc research). I build ML and LLM systems that hold up in production, and I care most about the parts that usually break: evaluation, data quality, cost, and failure modes.
 
-GitHub Stats
-------------
-[![Moin's GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=mo-inkhan&theme=radical)](https://moinkhan.dev)
-
-[![Moin's GitHub stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=mo-inkhan&show_icons=true&theme=radical&include_all_commits=true&count_private=true)](https://moinkhan.dev)
-
-[![Moin's Top Languages](https://moinkhan.dev/assets/languages-used.svg)](https://moinkhan.dev)
-
-[![Moin's Activity](https://github-readme-activity-graph.vercel.app/graph?username=mo-inkhan&theme=github&custom_title=Moin%27s%20Contributions&radius=10&area=true)](https://moinkhan.dev)
-
-Tech Stack
-----------
-<p style="width: 100%; margin: 0 -20px">
-    <img src="https://icongr.am/devicon/amazonwebservices-original.svg?size=96&color=currentColor" alt="Amazonwebservices" title="Amazonwebservices" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/digitalocean/digitalocean-original.svg" alt="Digitalocean" title="Digitalocean" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" title="Firebase" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/git-original.svg?size=96&color=currentColor" alt="Git" title="Git" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/github-original.svg?size=96&color=currentColor" alt="Github" title="Github" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/gitlab-original.svg?size=96&color=currentColor" alt="Gitlab" title="Gitlab" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-plain.svg" alt="PHP" title="PHP" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/composer/composer-original.svg" alt="Composer" title="Composer" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/laravel-plain.svg?size=96&color=ff2d20" alt="Laravel" title="Laravel" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/codeigniter-plain.svg?size=96&color=dd4814" alt="Codeigniter" title="Codeigniter" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" alt="Wordpress" title="Wordpress" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/mysql-original-wordmark.svg?size=96&color=currentColor" alt="Mysql" title="Mysql" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/redis-original.svg?size=96&color=currentColor" alt="Redis" title="Redis" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/ubuntu-plain.svg?size=96&color=e95420" alt="Ubuntu" title="Ubuntu" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/windows8-original.svg?size=96&color=currentColor" alt="Windows8" title="Windows8" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/apple-original.svg?size=96&color=currentColor" alt="Apple" title="Apple" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/android-original.svg?size=96&color=currentColor" alt="Android" title="Android" width="51px" style="margin: 20px;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Jupyter_logo.svg/1200px-Jupyter_logo.svg.png" alt="Jupyter" title="Jupyter" width="51px" style="margin: 20px;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Tensorflow_logo.svg" alt="TensorFlow" title="TensorFlow" width="51px" style="margin: 20px;">
-    <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/scikit-learn/scikit-learn.png" alt="ScikitLearn" title="ScikitLearn" width="51px" style="margin: 20px;">
-    <img src="https://numpy.org/images/logo.svg" alt="Numpy" title="Numpy" width="51px" style="margin: 20px;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Created_with_Matplotlib-logo.svg/1024px-Created_with_Matplotlib-logo.svg.png" alt="MaltplotLib" title="MaltplotLib" width="51px" style="margin: 20px;">
-    <img src="https://www.clipartmax.com/png/middle/349-3490136_anaconda-icon-anaconda-python-icon.png" alt="Anaconda" title="Anaconda" width="51px" style="margin: 20px;">
-    <img src="https://numfocus.org/wp-content/uploads/2016/07/pandas-logo-300.png" alt="Pandas" title="Pandas" width="51px" style="margin: 20px;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/OpenCV_Logo_with_text_svg_version.svg" alt="OpenCV" title="OpenCV" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/docker-original.svg?size=96&color=currentColor" alt="Docker" title="Docker" width="51px" style="margin: 20px;">
-    <img src="https://afaan.dev/assets/traefik-icon.svg" alt="Traefik" title="Traefik" width="51px" style="margin: 20px;">
-    <img src="https://afaan.dev/assets/cloudflare.svg" alt="Cloudflare" title="Cloudflare" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/html5-original.svg?size=96&color=currentColor" alt="Html5" title="Html5" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/css3-original.svg?size=96&color=currentColor" alt="Css3" title="Css3" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" alt="SASS" title="SASS" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/bootstrap-plain.svg?size=96&color=7952b3" alt="Bootstrap" title="Bootstrap" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" alt="Tailwind" title="Tailwind" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/javascript-original.svg?size=96&color=currentColor" alt="Javascript" title="Javascript" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/typescript-original.svg?size=96&color=currentColor" alt="Typescript" title="Typescript" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/nodejs-original.svg?size=96&color=currentColor" alt="NodeJS" title="NodeJS" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/express-original-wordmark.svg?size=96&color=currentColor" alt="Express" title="Express" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/sequelize-original.svg?size=96&color=currentColor" alt="Sequelize" title="Sequelize" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/vuejs-original.svg?size=96&color=currentColor" alt="Vuejs" title="Vuejs" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/react-original.svg?size=96&color=currentColor" alt="React" title="React" width="51px" style="margin: 20px;">
-    <img src="https://afaan.dev/assets/react-native.svg" alt="React Native" title="React Native" width="51px" style="margin: 20px;">
-    <img src="https://afaan.dev/assets/expo.svg" alt="Expo" title="Expo" width="51px" style="margin: 20px;">
-    <img src="https://afaan.dev/assets/zapier.svg" alt="Zapier" title="Zapier" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/jquery-original.svg?size=96&color=currentColor" alt="Jquery" title="Jquery" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/python-original.svg?size=96&color=currentColor" alt="Python" title="Python" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/c-original.svg?size=96&color=currentColor" alt="C" title="C" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/cplusplus-original.svg?size=96&color=currentColor" alt="Cplusplus" title="Cplusplus" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/csharp-original.svg?size=96&color=currentColor" alt="Csharp" title="Csharp" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/java-original.svg?size=96&color=currentColor" alt="Java" title="Java" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-plain-wordmark.svg" alt="DotNet" title="DotNet" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/apache-original.svg?size=96&color=currentColor" alt="Apache" title="Apache" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/ssh-original-wordmark.svg?size=96&color=currentColor" alt="Ssh" title="Ssh" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/inkscape/inkscape-original.svg" alt="Inkscape" title="Inkscape" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="Vscode" title="Vscode" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/visualstudio-plain.svg?size=96&color=currentColor" alt="Visualstudio" title="Visualstudio" width="51px" style="margin: 20px;">
-    <img src="https://afaan.dev/assets/postman.svg" alt="Postman" title="Postman" width="51px" style="margin: 20px;">
-    <img src="https://www.devart.com/images/products/logos/dbforge-mysql-studio.svg" alt="DbForge Studio" title="DbForge Studio" width="51px" style="margin: 20px;">
-    <img src="https://icongr.am/devicon/trello-plain.svg?size=96&color=026aa7" alt="Trello" title="Trello" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="51px" style="margin: 20px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original.svg" alt="Slack" title="Slack" width="51px" style="margin: 20px;">
+<p>
+  <img src="https://img.shields.io/badge/Applied_ML-0d1712?style=for-the-badge&labelColor=0d1712&color=238636" alt="Applied ML" />
+  <img src="https://img.shields.io/badge/LLM_Systems-0d1712?style=for-the-badge&color=238636" alt="LLM Systems" />
+  <img src="https://img.shields.io/badge/Evaluation-0d1712?style=for-the-badge&color=238636" alt="Evaluation" />
+  <img src="https://img.shields.io/badge/Scientific_ML-0d1712?style=for-the-badge&color=238636" alt="Scientific ML" />
+  <img src="https://img.shields.io/badge/Data_Quality-0d1712?style=for-the-badge&color=238636" alt="Data Quality" />
 </p>
+
+[Production work](#production-work) · [How I work](#how-i-work) · [Toolkit](#toolkit) · [Research roots](#research-roots) · [Now](#currently-thinking-about)
+
+![Green terminal prompt connected to a branching code graph](assets/code-banner.svg)
+
+![Highlights: Principal Data Scientist, CTO, Gold Medalist, IISc research](assets/highlights.svg)
+
+---
+
+## Production work
+
+Most of my work runs inside commercial products, so the code is private. These are the systems and the decisions behind them.
+
+### 1. LLM-assisted survey generation and summarization · Centiment
+
+**Problem.** Researchers spend hours drafting questionnaires and reading thousands of open-ended responses. Generic LLM output is fluent but methodologically weak: leading questions, double-barrelled items, summaries that over-weight vivid outliers.
+
+```mermaid
+flowchart LR
+    A[Research brief] --> B[Schema-constrained<br/>generation]
+    B --> C{Validation<br/>bias, logic, scales}
+    C -- fail --> B
+    C -- pass --> D[Survey in field]
+    D --> E[Open-ended responses]
+    E --> F[Theme clustering]
+    F --> G[Grounded summary<br/>with cited responses]
+    H[(Eval set +<br/>LLM-as-judge)] -. regression gate .-> B
+    H -. regression gate .-> G
+```
+
+**What I built**
+- A generation pipeline that turns a research brief into a structured survey (question types, logic, answer scales) with schema-constrained output instead of free text.
+- Summarization that groups themes first and summarizes second, so every claim traces back to supporting responses.
+- An evaluation harness: rubric-based LLM grading plus human-labelled reference sets, run on every prompt or model change, so regressions surface before customers see them.
+
+**Trade-offs I owned.** Model choice per step by cost and latency, not by default. Structured outputs and validation over prompt cleverness. Grounding and citation over "nicer" prose.
+
+### 2. Automated response-quality validation · Centiment
+
+**Problem.** Paid panels attract speeders, straight-liners, bots and, increasingly, LLM-written answers. Bad responses silently corrupt every downstream analysis.
+
+```mermaid
+flowchart LR
+    R[Response] --> S1[Behavioural signals<br/>timing, patterns, consistency]
+    R --> S2[Text models<br/>gibberish, copy-paste,<br/>off-topic, machine-written]
+    S1 --> M[Calibrated risk score<br/>+ reasons]
+    S2 --> M
+    M --> T{Per-project<br/>threshold}
+    T -- low risk --> OK[Accept]
+    T -- uncertain --> HR[Human review]
+    T -- high risk --> RJ[Reject with audit trail]
+    HR -. labels .-> S2
+```
+
+**What I built**
+- A layered scoring system combining behavioural signals with text-level models.
+- Decisions expressed as calibrated risk scores with reasons, not a black-box reject, so operations teams can tune thresholds per project and audit each call.
+
+**Why it is hard.** Labels are scarce and adversarial behaviour drifts. False positives cost real respondents money and trust, so precision on the reject path matters more than headline accuracy.
+
+### 3. Analytics, predictive modelling and platform · Centiment
+
+- Predictive models for operational questions such as completion, quality, and fielding outcomes, built to be explainable to non-technical stakeholders.
+- Application and database architecture for analytics workloads, plus deployment automation so models and AI features ship through the same pipeline as product code.
+
+### 4. Technical leadership · Eonyx Infotech (CTO, Designated Partner)
+
+Own architecture, hiring bar, and delivery for client products that combine software engineering with applied AI/ML: scoping what should be ML and what should be a rule, choosing build vs buy, and getting systems from prototype to monitored production.
+
+---
+
+## How I work
+
+| Principle | In practice |
+|---|---|
+| **Evaluation before iteration** | No prompt or model change ships without an offline eval set and a regression check. |
+| **Simple baseline first** | Heuristics and linear models set the bar. Complexity has to beat it measurably. |
+| **Data quality is the model** | I spend more time on labelling, validation and leakage checks than on architecture search. |
+| **Design for failure** | Structured outputs, schema validation, fallbacks, timeouts and cost ceilings on every LLM call. |
+| **Explainability for the user, not the paper** | Every automated decision carries a reason a stakeholder can act on. |
+| **Physics-informed instincts** | Materials science taught me to distrust models that fit data but violate known constraints. |
+
+### Better questions over faster answers
+
+I believe the best AI assistant improves the human's reasoning, not just their throughput. So I built [**rubber-duck**](https://github.com/mo-inkhan/rubber-duck), a Claude Code plugin that debugs with you one question at a time and only reveals the answer when you ask.
+
+[![Illustrative rubber-duck session showing a follow-up question about an API timeout](assets/rubber-duck-preview.svg)](https://github.com/mo-inkhan/rubber-duck)
+
+---
+
+## Toolkit
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,ts,php,laravel,postgres,mysql,docker,githubactions,aws&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, TypeScript, PHP, Laravel, PostgreSQL, MySQL, Docker, GitHub Actions, AWS" />
+</p>
+
+| Area | Depth |
+|---|---|
+| **Modelling** | NumPy, SciPy, pandas, statistical inference, calibration, Monte Carlo methods |
+| **LLM systems** | OpenAI and Anthropic APIs, structured outputs, RAG, embeddings, LLM-as-judge evaluation, agentic tooling |
+| **Engineering** | REST APIs, database design, CI/CD, cloud deployment, observability and cost tracking |
+
+---
+
+## Research roots
+
+![Abstract lattice with two domains meeting along an irregular boundary](assets/materials-lattice.svg)
+
+**B.Tech, Metallurgical and Materials Engineering, NIT Srinagar** · Gold Medalist, First Rank (9.212/10)
+
+```mermaid
+timeline
+    title From materials to machine learning
+    IISc Bengaluru : Monte Carlo + Ising model for spinodal decomposition
+    NIT Srinagar : ANN property prediction for ECAP iron and Ni superalloys : ML linking NDT to destructive tests : CNN image restoration
+    Industry : Principal Data Scientist, Centiment : CTO, Eonyx Infotech
+```
+
+The common thread from then to now: small, noisy, expensive data, and models that must respect the physics or the business they sit inside.
+
+---
+
+## Currently thinking about
+
+- Reliable evaluation for LLM features when ground truth is subjective
+- Detecting machine-generated text in adversarial, low-label settings
+- Scientific ML and clinical decision support for resource-constrained healthcare
+
+Open to conversations on applied ML, LLM systems in production, and scientific machine learning.
+
+[Browse repositories](https://github.com/mo-inkhan?tab=repositories)

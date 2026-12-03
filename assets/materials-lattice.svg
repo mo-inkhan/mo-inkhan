@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="104" viewBox="0 0 960 104" role="img" aria-labelledby="title">
+  <title id="title">Abstract lattice with two domains meeting along an irregular boundary</title>
+  <defs>
+    <linearGradient id="field" x2="1" y2="0">
+      <stop stop-color="#102a34"/>
+      <stop offset="1" stop-color="#173940"/>
+    </linearGradient>
+    <pattern id="lattice" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.45" fill="#87b6c1"/>
+    </pattern>
+    <pattern id="domain" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="2.05" fill="#a2ded1"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="104" rx="10" fill="url(#field)"/>
+  <rect x="16" y="12" width="928" height="80" rx="5" fill="url(#lattice)" opacity=".47"/>
+  <path d="M500 12h444v80H422l31-16 36-16-22-16 54-16z" fill="url(#domain)" opacity=".86"/>
+  <path d="m500 12 21 16-54 16 22 16-36 16-31 16" fill="none" stroke="#a2ded1" stroke-opacity=".7"/>
+</svg>

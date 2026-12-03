@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" viewBox="0 0 760 200" role="img" aria-labelledby="title">
+  <title id="title">Example rubber-duck session: a developer asks about an API timeout and the plugin responds with a diagnostic question.</title>
+  <rect x="1" y="1" width="758" height="198" rx="12" fill="#0d1712" stroke="#315940" stroke-width="2"/>
+  <path d="M2 47h756" stroke="#315940"/>
+  <g fill="#6bd98c">
+    <circle cx="25" cy="24" r="4"/>
+    <circle cx="41" cy="24" r="4" opacity=".6"/>
+    <circle cx="57" cy="24" r="4" opacity=".3"/>
+  </g>
+  <g font-family="Consolas, monospace">
+    <text x="78" y="30" fill="#9bc3a8" font-size="18">rubber-duck / example session</text>
+    <text x="24" y="84" fill="#a1efb6" font-size="25">&gt; /duck My API times out</text>
+    <text x="24" y="132" fill="#e4f1e7" font-size="24">Which step takes longest?</text>
+    <text x="24" y="168" fill="#e4f1e7" font-size="24">How would you isolate it?</text>
+  </g>
+</svg>

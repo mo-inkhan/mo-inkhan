@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="130" viewBox="0 0 860 130" role="img" aria-labelledby="t">
+  <title id="t">Highlights: Principal Data Scientist at Centiment, CTO at Eonyx Infotech, Gold Medalist at NIT Srinagar, research at IISc Bengaluru.</title>
+  <g font-family="Consolas, monospace">
+    <g>
+      <rect x="1" y="1" width="205" height="128" rx="12" fill="#0d1712" stroke="#315940" stroke-width="2"/>
+      <text x="20" y="38" fill="#6bd98c" font-size="14">// role</text>
+      <text x="20" y="76" fill="#e4f1e7" font-size="22" font-weight="bold">Principal DS</text>
+      <text x="20" y="104" fill="#9bc3a8" font-size="15">Centiment</text>
+    </g>
+    <g transform="translate(218 0)">
+      <rect x="1" y="1" width="205" height="128" rx="12" fill="#0d1712" stroke="#315940" stroke-width="2"/>
+      <text x="20" y="38" fill="#6bd98c" font-size="14">// leadership</text>
+      <text x="20" y="76" fill="#e4f1e7" font-size="22" font-weight="bold">CTO</text>
+      <text x="20" y="104" fill="#9bc3a8" font-size="15">Eonyx Infotech</text>
+    </g>
+    <g transform="translate(436 0)">
+      <rect x="1" y="1" width="205" height="128" rx="12" fill="#0d1712" stroke="#315940" stroke-width="2"/>
+      <text x="20" y="38" fill="#6bd98c" font-size="14">// rank 1 · 9.212</text>
+      <text x="20" y="76" fill="#e4f1e7" font-size="22" font-weight="bold">Gold Medalist</text>
+      <text x="20" y="104" fill="#9bc3a8" font-size="15">NIT Srinagar</text>
+    </g>
+    <g transform="translate(654 0)">
+      <rect x="1" y="1" width="204" height="128" rx="12" fill="#0d1712" stroke="#315940" stroke-width="2"/>
+      <text x="20" y="38" fill="#6bd98c" font-size="14">// research</text>
+      <text x="20" y="76" fill="#e4f1e7" font-size="22" font-weight="bold">Monte Carlo</text>
+      <text x="20" y="104" fill="#9bc3a8" font-size="15">IISc Bengaluru</text>
+    </g>
+  </g>
+</svg>
