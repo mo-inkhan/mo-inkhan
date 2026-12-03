@@ -2,6 +2,8 @@
 
 **Principal Data Scientist at [Centiment](https://www.centiment.co)**
 
+[moinkhan.dev](https://moinkhan.dev) · [LinkedIn](https://www.linkedin.com/in/mo-inkhan/) · [hello@moinkhan.dev](mailto:hello@moinkhan.dev)
+
 I work at Centiment, a market research platform, where I lead data science across LLM-powered product features, data quality and fraud detection, predictive analytics, and the ML infrastructure that ships them to production.
 
 I build ML and LLM systems that hold up in production, and I care most about the parts that usually break: evaluation, data quality, cost, and failure modes.
