@@ -8,9 +8,9 @@ I build ML and LLM systems that hold up in production, and I care most about the
 
 [Problems I work on](#problems-i-work-on) · [Now](#currently-thinking-about)
 
-![Coral terminal prompt connected to a branching code graph](assets/code-banner.svg)
+<img src="assets/code-banner.svg" width="100%" alt="Coral terminal prompt connected to a branching code graph" />
 
-![Focus areas: LLM systems, evaluation, data quality, scientific ML](assets/highlights.svg)
+<img src="assets/highlights.svg" width="100%" alt="Focus areas: LLM systems, evaluation, data quality, scientific ML" />
 
 ---
 
@@ -60,7 +60,7 @@ flowchart LR
 
 An LLM feature without evals is a demo. Every prompt, model or retrieval change replays against a golden set, gets scored on quality, cost and latency, and is blocked automatically when a guardrail metric regresses, even if the headline numbers improve.
 
-![Evaluation run where a cheaper candidate is blocked because faithfulness regressed](assets/eval-gate.svg)
+<img src="assets/eval-gate.svg" width="100%" alt="Evaluation run where a cheaper candidate is blocked because faithfulness regressed" />
 
 ### ▸ Making LLMs affordable at scale
 
@@ -78,7 +78,7 @@ Models degrade quietly: inputs drift, providers update weights, prompts accumula
 
 ## Currently thinking about
 
-![Abstract lattice with two domains meeting along an irregular boundary](assets/materials-lattice.svg)
+<img src="assets/materials-lattice.svg" width="100%" alt="Abstract lattice with two domains meeting along an irregular boundary" />
 
 - **Evaluating without ground truth.** Reliable evals for open-ended LLM output, and the known biases of LLM-as-judge: position, verbosity and self-preference.
 - **Detecting machine-generated text.** Why detectors and watermarks break under paraphrasing, and what robust provenance could look like.
