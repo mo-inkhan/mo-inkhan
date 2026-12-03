@@ -2,7 +2,7 @@
 
 **Principal Data Scientist at [Centiment](https://www.centiment.co)**
 
-[moinkhan.dev](https://moinkhan.dev) · [LinkedIn](https://www.linkedin.com/in/mo-inkhan/) · [hello@moinkhan.dev](mailto:hello@moinkhan.dev)
+The long version lives at **[moinkhan.dev](https://moinkhan.dev)**, the formal one on **[LinkedIn](https://www.linkedin.com/in/mo-inkhan/)**, and the short one is **[hello@moinkhan.dev](mailto:hello@moinkhan.dev)**.
 
 I work at Centiment, a market research platform, where I lead data science across LLM-powered product features, data quality and fraud detection, predictive analytics, and the ML infrastructure that ships them to production.
 
