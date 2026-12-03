@@ -1,6 +1,8 @@
 # Moin Khan
 
-**Principal Data Scientist at Centiment**
+**Principal Data Scientist at [Centiment](https://www.centiment.co)**
+
+I work at Centiment, a market research platform, where I lead data science across LLM-powered product features, data quality and fraud detection, predictive analytics, and the ML infrastructure that ships them to production.
 
 Materials engineer by training. I build ML and LLM systems that hold up in production, and I care most about the parts that usually break: evaluation, data quality, cost, and failure modes.
 
