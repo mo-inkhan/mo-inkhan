@@ -2,21 +2,29 @@
 
 **Principal Data Scientist at [Centiment](https://www.centiment.co)**
 
+<a href="https://moinkhan.dev"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FF7F50&vCenter=true&width=640&lines=LLM+systems+that+hold+up+in+production;No+eval%2C+no+ship.;Every+claim+needs+a+receipt.;Silent+failures+are+the+loudest." alt="LLM systems that hold up in production. No eval, no ship. Every claim needs a receipt." /></a>
+
 The long version lives at **[moinkhan.dev](https://moinkhan.dev)**, the formal one on **[LinkedIn](https://www.linkedin.com/in/mo-inkhan/)**, and the short one is **[hello@moinkhan.dev](mailto:hello@moinkhan.dev)**.
 
 I work at Centiment, a market research platform, where I lead data science across LLM-powered product features, data quality and fraud detection, predictive analytics, and the ML infrastructure that ships them to production.
 
 I build ML and LLM systems that hold up in production, and I care most about the parts that usually break: evaluation, data quality, cost, and failure modes.
 
-[Hard problems, shipped](#hard-problems-shipped) · [On my radar](#on-my-radar)
+[Hard problems, shipped](#hard-problems-shipped) · [On my radar](#on-my-radar) · [Get in touch](#get-in-touch)
 
 <p align="center"><img src="assets/code-banner.svg" alt="Coral terminal prompt connected to a branching code graph" /></p>
 
 <p align="center"><img src="assets/highlights.svg" alt="Focus areas: LLM systems, evaluation, data quality, scientific ML" /></p>
 
+<br />
+
 ---
 
-## Hard problems, shipped
+<br />
+
+<a id="hard-problems-shipped"></a>
+
+## <img src="assets/tag-shipped.svg" alt="n = 7" height="26" align="absmiddle" /> Hard problems, shipped
 
 Most of my work runs inside commercial products, so the code is private. These are the problems and how I approach them.
 
@@ -83,9 +91,15 @@ Unstructured text only becomes useful once it is consistently labelled. Embeddin
 
 Models degrade quietly: inputs drift, providers update weights, prompts accumulate patches. Calibrated confidence, drift monitoring and sampled human review turn silent failures into alerts, with explanations stakeholders can act on.
 
+<br />
+
 ---
 
-## On my radar
+<br />
+
+<a id="on-my-radar"></a>
+
+## <img src="assets/tag-radar.svg" alt="still training" height="26" align="absmiddle" /> On my radar
 
 <p align="center"><img src="assets/materials-lattice.svg" alt="Abstract lattice with two domains meeting along an irregular boundary" /></p>
 
@@ -95,7 +109,19 @@ Models degrade quietly: inputs drift, providers update weights, prompts accumula
 - **Reasoning models and test-time compute.** When extra thinking tokens pay off in production, and when they are expensive theatre.
 - **Detecting machine-generated text.** Why detectors and watermarks break under paraphrasing, and what robust provenance could look like.
 
-Open to conversations on applied ML, LLM systems in production, and scientific machine learning.
+<br />
+
+---
+
+<br />
+
+<a id="get-in-touch"></a>
+
+## <img src="assets/tag-contact.svg" alt="model.predict(you)" height="26" align="absmiddle" /> Get in touch
+
+<p align="center"><img src="assets/status.svg" alt="Status: shipping evals and guardrails, reading about LLM-judge bias, debugging JSON, coffee at 87%" /></p>
+
+Open to conversations on applied ML, LLM systems in production, and scientific machine learning. Say [hello@moinkhan.dev](mailto:hello@moinkhan.dev), or find me on [LinkedIn](https://www.linkedin.com/in/mo-inkhan/).
 
 <p align="center">
   <a href="https://github.com/mo-inkhan">
@@ -104,3 +130,5 @@ Open to conversations on applied ML, LLM systems in production, and scientific m
 </p>
 
 [Browse repositories](https://github.com/mo-inkhan?tab=repositories)
+
+<p align="center"><sub>Built with markdown, SVG and an unreasonable amount of coffee · <a href="#moin-khan">back to top ↑</a></sub></p>

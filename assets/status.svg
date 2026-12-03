@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="t">
+  <title id="t">Status terminal: currently shipping evals and guardrails, reading about LLM-as-judge bias, debugging malformed JSON, coffee at 87 percent.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22130d"/>
+      <stop offset="1" stop-color="#0f0805"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff9b7a"/>
+      <stop offset="1" stop-color="#ff5f2e"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .m{font:15px Consolas,'JetBrains Mono',monospace}
+    .k{fill:#ff9b7a}.v{fill:#fbeae4}.d{fill:#9c7466}.c{fill:#ff7f50}
+    .l{opacity:0;animation:in .4s ease forwards}
+    @keyframes in{to{opacity:1}}
+    .cur{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .fill{animation:grow 1.6s ease-out 2.4s both}
+    @keyframes grow{from{width:0}}
+  </style>
+  <rect x="1" y="1" width="958" height="228" rx="14" fill="url(#bg)" stroke="#4f2a1e" stroke-width="1.5"/>
+  <path d="M1 44H959" stroke="#4f2a1e"/>
+  <g fill="#ff7f50"><circle cx="24" cy="22" r="5"/><circle cx="42" cy="22" r="5" opacity=".55"/><circle cx="60" cy="22" r="5" opacity=".25"/></g>
+  <text class="m d" x="82" y="27">~ · whoami --verbose</text>
+
+  <g class="m">
+    <text class="l" x="28" y="82" style="animation-delay:.2s"><tspan class="c">❯ </tspan><tspan class="v">status</tspan></text>
+    <text class="l" x="48" y="112" style="animation-delay:.7s"><tspan class="k">shipping   </tspan><tspan class="v">evals, guardrails, and fewer 3 a.m. alerts</tspan></text>
+    <text class="l" x="48" y="138" style="animation-delay:1.2s"><tspan class="k">reading    </tspan><tspan class="v">why LLM judges prefer longer answers</tspan></text>
+    <text class="l" x="48" y="164" style="animation-delay:1.7s"><tspan class="k">debugging  </tspan><tspan class="v">a model that swears the JSON is valid</tspan></text>
+    <text class="l" x="48" y="190" style="animation-delay:2.2s"><tspan class="k">coffee     </tspan></text>
+  </g>
+  <g class="l" style="animation-delay:2.2s">
+    <rect x="160" y="177" width="220" height="16" rx="4" fill="#2e1810" stroke="#4f2a1e"/>
+    <rect class="fill" x="160" y="177" width="191" height="16" rx="4" fill="url(#bar)"/>
+    <text class="m v" x="394" y="190">87%</text>
+  </g>
+  <text class="m c cur" x="440" y="190">▍</text>
+</svg>
