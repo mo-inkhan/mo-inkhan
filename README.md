@@ -6,7 +6,7 @@ I work at Centiment, a market research platform, where I lead data science acros
 
 I build ML and LLM systems that hold up in production, and I care most about the parts that usually break: evaluation, data quality, cost, and failure modes.
 
-[Problems I work on](#problems-i-work-on) · [Now](#currently-thinking-about)
+[Hard problems, shipped](#hard-problems-shipped) · [On my radar](#on-my-radar)
 
 <p align="center"><img src="assets/code-banner.svg" alt="Coral terminal prompt connected to a branching code graph" /></p>
 
@@ -14,11 +14,12 @@ I build ML and LLM systems that hold up in production, and I care most about the
 
 ---
 
-## Problems I work on
+## Hard problems, shipped
 
 Most of my work runs inside commercial products, so the code is private. These are the problems and how I approach them.
 
-### ▸ Reliable structured output
+### ▸ Contracts, not vibes
+*Reliable structured output*
 
 LLMs are fluent but unreliable as components: malformed JSON, missing fields, plausible values that break downstream logic. I treat every model call as an untrusted API: schema-constrained generation, validation and repair loops, typed contracts between steps, and deterministic fallbacks when the model cannot comply.
 
@@ -34,11 +35,13 @@ flowchart LR
     H[(Eval set +<br/>LLM-as-judge)] -. regression gate .-> B
 ```
 
-### ▸ Grounding and hallucination
+### ▸ Every claim needs a receipt
+*Grounding and hallucination*
 
 Generating text is easy. Generating text that is true to its sources is not. Retrieval, extraction and summarization are designed so every claim traces back to evidence, unsupported statements are flagged before they ship, and minority signals are not drowned out by whatever is most vivid.
 
-### ▸ Trustworthy inputs in an age of generated content
+### ▸ Garbage in, confidently out
+*Trustworthy inputs in an age of generated content*
 
 Bots, low-effort input and LLM-written text now contaminate the data that models learn from and decisions rely on. A layered system combines behavioural signals with text models and returns a calibrated risk score with reasons, so every decision is tunable and auditable. Labels are scarce and adversaries adapt, and false positives hurt real users, so precision on the reject path matters more than headline accuracy.
 
@@ -56,39 +59,39 @@ flowchart LR
     HR -. labels .-> S2
 ```
 
-### ▸ Evaluation as a release gate
+### ▸ No eval, no ship
+*Evaluation as a release gate*
 
 An LLM feature without evals is a demo. Every prompt, model or retrieval change replays against a golden set, gets scored on quality, cost and latency, and is blocked automatically when a guardrail metric regresses, even if the headline numbers improve.
 
 <p align="center"><img src="assets/eval-gate.svg" alt="Evaluation run where a cheaper candidate is blocked because faithfulness regressed" /></p>
 
-### ▸ Making LLMs affordable at scale
+### ▸ Every token has a price tag
+*Making LLMs affordable at scale*
 
 Token spend grows faster than usage if nobody is watching. I route each step to the smallest model that passes its eval, cache and batch where outputs are deterministic enough, and track cost per feature so trade-offs are explicit decisions rather than surprises on an invoice.
 
-### ▸ Classification and extraction at scale
+### ▸ From text chaos to taxonomy
+*Classification and extraction at scale*
 
 Unstructured text only becomes useful once it is consistently labelled. Embeddings and LLMs propose a taxonomy, humans refine it, and the model applies it with confidence scores, so low-certainty cases go to review instead of silently into a dashboard.
 
-### ▸ Knowing when the model is wrong
+### ▸ Silent failures are the loudest
+*Knowing when the model is wrong*
 
 Models degrade quietly: inputs drift, providers update weights, prompts accumulate patches. Calibrated confidence, drift monitoring and sampled human review turn silent failures into alerts, with explanations stakeholders can act on.
 
 ---
 
-## Currently thinking about
+## On my radar
 
 <p align="center"><img src="assets/materials-lattice.svg" alt="Abstract lattice with two domains meeting along an irregular boundary" /></p>
 
-- **Evaluating without ground truth.** Reliable evals for open-ended LLM output, and the known biases of LLM-as-judge: position, verbosity and self-preference.
+- **Trustworthy AI.** Calibration, abstention and provenance, so LLM systems know what they do not know and can show their work.
+- **Evaluating without ground truth.** Reliable evals for open-ended output, and the biases of LLM-as-judge.
+- **Agent reliability.** Error compounding across long-horizon tool use, and evals that measure whole tasks, not single turns.
+- **Reasoning models and test-time compute.** When extra thinking tokens pay off in production, and when they are expensive theatre.
 - **Detecting machine-generated text.** Why detectors and watermarks break under paraphrasing, and what robust provenance could look like.
-- **Reasoning models and test-time compute.** When spending more tokens on thinking pays off in production, and when it is expensive theatre.
-- **Agent reliability.** Long-horizon tool use, error compounding across steps, and evals that measure whole tasks, not single turns.
-- **Synthetic data and model collapse.** Training and evaluating on LLM-generated data without amplifying the model's own blind spots.
-- **Calibration and uncertainty in LLMs.** Getting models to know what they do not know, so systems can abstain or escalate.
-- **Distillation and small models.** Compressing frontier capabilities into cheap, private, task-specific models.
-- **Interpretability in practice.** Using sparse features and probing to debug real failures, not just study toy ones.
-- **Clinical decision support.** Scientific ML and LLMs for early detection in resource-constrained healthcare.
 
 Open to conversations on applied ML, LLM systems in production, and scientific machine learning.
 
