@@ -6,14 +6,6 @@ I work at Centiment, a market research platform, where I lead data science acros
 
 I build ML and LLM systems that hold up in production, and I care most about the parts that usually break: evaluation, data quality, cost, and failure modes.
 
-<p>
-  <img src="https://img.shields.io/badge/Applied_ML-1a0f0b?style=for-the-badge&color=ff7f50" alt="Applied ML" />
-  <img src="https://img.shields.io/badge/LLM_Systems-1a0f0b?style=for-the-badge&color=ff7f50" alt="LLM Systems" />
-  <img src="https://img.shields.io/badge/Evaluation-1a0f0b?style=for-the-badge&color=ff7f50" alt="Evaluation" />
-  <img src="https://img.shields.io/badge/Scientific_ML-1a0f0b?style=for-the-badge&color=ff7f50" alt="Scientific ML" />
-  <img src="https://img.shields.io/badge/Data_Quality-1a0f0b?style=for-the-badge&color=ff7f50" alt="Data Quality" />
-</p>
-
 [Problems I work on](#problems-i-work-on) · [Now](#currently-thinking-about)
 
 ![Coral terminal prompt connected to a branching code graph](assets/code-banner.svg)
