@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-labelledby="t">
+  <title id="t">An evaluation run for a new summarizer prompt: faithfulness, coverage and cost are scored against the production baseline, and the release gate blocks it because faithfulness regressed.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1f16"/>
+      <stop offset="1" stop-color="#070d0a"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .m{font:13px Consolas,monospace}
+    .u{fill:#a1efb6}.a{fill:#e4f1e7}.dim{fill:#6f8f7a}.bad{fill:#f0883e}
+    .k{font:600 11px Consolas,monospace;fill:#6bd98c;letter-spacing:2px}
+    .t{font:700 15px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#eaf5ee}
+    .s{font:12px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#8fb39b}
+    .l{opacity:0;animation:in .4s ease forwards}
+    @keyframes in{to{opacity:1}}
+    .n{fill:#0d1712;stroke:#3fb950;stroke-width:1.5}
+    .e{stroke:#2a4d37;stroke-width:1.5}
+  </style>
+  <rect x="1" y="1" width="858" height="298" rx="14" fill="url(#bg)" stroke="#2a4d37" stroke-width="1.5"/>
+  <path d="M1 44H859M520 44V299" stroke="#2a4d37"/>
+  <g fill="#3fb950"><circle cx="24" cy="22" r="5"/><circle cx="42" cy="22" r="5" opacity=".55"/><circle cx="60" cy="22" r="5" opacity=".25"/></g>
+  <text class="m dim" x="82" y="27">~/evals  ·  summarizer</text>
+  <text class="k" x="540" y="27">RELEASE GATE</text>
+
+  <g class="m">
+    <text class="l u" x="24" y="78" style="animation-delay:.2s">❯ eval run summarizer --candidate v13 --base v12</text>
+    <text class="l dim" x="24" y="106" style="animation-delay:.8s">  1,200 golden cases · judge + human labels</text>
+    <text class="l a" x="24" y="140" style="animation-delay:1.4s">  coverage       0.91 → 0.94   ▲ +0.03</text>
+    <text class="l a" x="24" y="166" style="animation-delay:2.0s">  cost / 1k      $0.42 → $0.31 ▲ -26%</text>
+    <text class="l bad" x="24" y="192" style="animation-delay:2.6s">  faithfulness   0.97 → 0.93   ▼ -0.04</text>
+    <text class="l dim" x="24" y="226" style="animation-delay:3.2s">  38 regressions · top cause: merged themes</text>
+    <text class="l bad" x="24" y="262" style="animation-delay:3.8s">✗ blocked: faithfulness below 0.95 floor</text>
+  </g>
+
+  <g>
+    <path class="e" d="M600 90V250"/>
+    <g class="l" style="animation-delay:.8s"><circle class="n" cx="600" cy="90" r="9"/><text class="t" x="622" y="88">Replay</text><text class="s" x="622" y="104">golden set, fixed seeds</text></g>
+    <g class="l" style="animation-delay:2.0s"><circle class="n" cx="600" cy="150" r="9"/><text class="t" x="622" y="148">Score</text><text class="s" x="622" y="164">quality · cost · latency</text></g>
+    <g class="l" style="animation-delay:3.2s"><circle class="n" cx="600" cy="210" r="9"/><text class="t" x="622" y="208">Diff</text><text class="s" x="622" y="224">cluster the regressions</text></g>
+    <g class="l" style="animation-delay:3.8s"><circle cx="600" cy="262" r="9" fill="#f0883e"/><text class="t" x="622" y="267">Ship or block</text></g>
+  </g>
+</svg>

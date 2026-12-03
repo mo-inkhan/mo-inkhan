@@ -12,7 +12,7 @@ Materials engineer by training. I build ML and LLM systems that hold up in produ
   <img src="https://img.shields.io/badge/Data_Quality-0d1712?style=for-the-badge&color=238636" alt="Data Quality" />
 </p>
 
-[Production work](#production-work) · [Tools](#tools-i-build) · [Toolkit](#toolkit) · [Education](#education) · [Now](#currently-thinking-about)
+[Problems I work on](#problems-i-work-on) · [Toolkit](#toolkit) · [Now](#currently-thinking-about)
 
 ![Green terminal prompt connected to a branching code graph](assets/code-banner.svg)
 
@@ -20,13 +20,13 @@ Materials engineer by training. I build ML and LLM systems that hold up in produ
 
 ---
 
-## Production work
+## Problems I work on
 
-Most of my work runs inside commercial products, so the code is private. These are the systems and the decisions behind them.
+Most of my work runs inside commercial products, so the code is private. These are the problems and how I approach them.
 
-### 1. LLM-assisted survey generation and summarization · Centiment
+### 1. Turning research intent into rigorous surveys
 
-**Problem.** Researchers spend hours drafting questionnaires and reading thousands of open-ended responses. Generic LLM output is fluent but methodologically weak: leading questions, double-barrelled items, summaries that over-weight vivid outliers.
+Generic LLM output is fluent but methodologically weak: leading questions, double-barrelled items, broken skip logic. I build generation pipelines that turn a research brief into a structured, schema-validated survey, with checks for bias, logic and scale design before anything reaches a respondent.
 
 ```mermaid
 flowchart LR
@@ -41,16 +41,13 @@ flowchart LR
     H -. regression gate .-> G
 ```
 
-**What I built**
-- A generation pipeline that turns a research brief into a structured survey (question types, logic, answer scales) with schema-constrained output instead of free text.
-- Summarization that groups themes first and summarizes second, so every claim traces back to supporting responses.
-- An evaluation harness: rubric-based LLM grading plus human-labelled reference sets, run on every prompt or model change, so regressions surface before customers see them.
+### 2. Summaries people can trust
 
-**Trade-offs I owned.** Model choice per step by cost and latency, not by default. Structured outputs and validation over prompt cleverness. Grounding and citation over "nicer" prose.
+Summarizing thousands of open-ended answers is easy. Summarizing them faithfully is not. Themes come first and prose second, so every claim in a summary traces back to the responses that support it, and vivid outliers never outweigh the majority.
 
-### 2. Automated response-quality validation
+### 3. Keeping bad data out
 
-Paid panels attract speeders, straight-liners, bots and, increasingly, LLM-written answers. Bad responses silently corrupt every downstream analysis.
+Paid panels attract speeders, straight-liners, bots and, increasingly, LLM-written answers. Bad responses silently corrupt every downstream analysis. A layered system combines behavioural signals with text models and returns a calibrated risk score with reasons, so every decision is tunable and auditable. Labels are scarce and fraud adapts, and false positives cost real people money, so precision on the reject path matters more than headline accuracy.
 
 ```mermaid
 flowchart LR
@@ -65,20 +62,23 @@ flowchart LR
     HR -. labels .-> S2
 ```
 
-A layered scoring system combines behavioural signals with text-level models and returns a calibrated risk score with reasons, not a black-box reject, so operations teams can tune thresholds per project and audit each call. Labels are scarce and adversarial behaviour drifts. False positives cost real respondents money and trust, so precision on the reject path matters more than headline accuracy.
+### 4. Evaluation as a release gate
 
-### 3. Analytics, predictive modelling and platform · Centiment
+An LLM feature without evals is a demo. Every prompt, model or retrieval change replays against a golden set, gets scored on quality, cost and latency, and is blocked automatically when a guardrail metric regresses, even if the headline numbers improve.
 
-- Predictive models for operational questions such as completion, quality, and fielding outcomes, built to be explainable to non-technical stakeholders.
-- Application and database architecture for analytics workloads, plus deployment automation so models and AI features ship through the same pipeline as product code.
+![Evaluation run where a cheaper candidate is blocked because faithfulness regressed](assets/eval-gate.svg)
 
----
+### 5. Making LLMs affordable at scale
 
-## Tools I build
+Token spend grows faster than usage if nobody is watching. I route each step to the smallest model that passes its eval, cache and batch where outputs are deterministic enough, and track cost per feature so trade-offs are explicit decisions rather than surprises on an invoice.
 
-**[rubber-duck](https://github.com/mo-inkhan/rubber-duck)** · A Claude Code plugin that debugs with you through questions instead of answers. It narrows the problem one step at a time and reveals the solution only when you ask.
+### 6. Coding open text at scale
 
-[![rubber-duck session narrowing an API timeout to a root cause through three questions](assets/rubber-duck-preview.svg)](https://github.com/mo-inkhan/rubber-duck)
+Researchers need open-ended answers mapped to consistent codes across waves and studies. Embeddings and LLM classification propose a codebook, humans refine it, and the model applies it with confidence scores so low-certainty cases go to review instead of silently into a chart.
+
+### 7. Forecasting before fielding
+
+How long will a study take to fill, what will it cost, and will a niche audience be reachable at all? Predictive models on historical fielding data estimate incidence, completion and time to field, so projects are priced and planned on evidence instead of gut feel, and explained in terms account teams can act on.
 
 ---
 
@@ -96,15 +96,9 @@ A layered scoring system combines behavioural signals with text-level models and
 
 ---
 
-## Education
+## Currently thinking about
 
 ![Abstract lattice with two domains meeting along an irregular boundary](assets/materials-lattice.svg)
-
-**B.Tech, Metallurgical and Materials Engineering · NIT Srinagar**
-
----
-
-## Currently thinking about
 
 - Reliable evaluation for LLM features when ground truth is subjective
 - Detecting machine-generated text in adversarial, low-label settings
